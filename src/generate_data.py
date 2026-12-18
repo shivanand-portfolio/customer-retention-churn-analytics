@@ -3,7 +3,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 rng=np.random.default_rng(21); n=3500
- tenure=rng.integers(0,73,n)
+tenure=rng.integers(0,73,n)
 monthly=rng.choice([20,35,50,70,90,110],n)
 contract=rng.choice(['Month-to-month','One year','Two year'],n,p=[.58,.24,.18])
 monthly_charges=(monthly+rng.normal(0,5,n)).clip(15,130).round(2)
