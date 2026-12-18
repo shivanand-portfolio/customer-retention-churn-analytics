@@ -1,31 +1,26 @@
 # Customer Retention & Churn Analytics
 
-An advanced data analytics portfolio project focused on customer retention, churn patterns, and revenue at risk using Python, PostgreSQL, and Power BI.
+Advanced portfolio project using **Python, PostgreSQL, and Power BI** to analyze churn, retention cohorts and monthly revenue at risk.
 
 ## Business questions
-- What percentage of customers churn?
-- Which customer segments and tenure groups have higher churn?
-- How much recurring revenue is associated with churned customers?
-- Which retention actions should the business prioritize?
-
-## Tools
-Python (pandas, NumPy, Matplotlib), PostgreSQL, Power BI, Excel.
+- What is the overall churn rate?
+- Which contract and tenure groups show higher churn?
+- How much monthly revenue is associated with churned customers?
+- Which customer cohorts should retention teams investigate?
 
 ## Dataset
-Synthetic demonstration data only. It contains no real customer records and does not represent actual company performance.
+Generate 3,500 reproducible synthetic customer records using a fixed random seed. No real customer data is used.
 
-## Planned structure
-- `data/` — customer dataset
-- `notebooks/` — exploratory analysis
-- `src/` — Python analysis scripts
-- `sql/` — PostgreSQL queries
-- `powerbi/` — dashboard build guide
-- `outputs/` — charts and analysis outputs
-
-## Local setup
+## Run locally
 ```bash
 pip install -r requirements.txt
+python src/generate_data.py
 python src/analyze_churn.py
 ```
 
-The repository will be expanded with the runnable project files and dashboard assets.
+Outputs are written to `outputs/`. PostgreSQL queries are in `sql/analysis.sql`.
+
+## Power BI
+Import `data/customer_retention.csv`. Suggested pages: Executive Overview, Customer Segments, and Retention Actions. DAX measures are documented in `powerbi/DASHBOARD_GUIDE.md`.
+
+**Note:** This is synthetic demonstration data, not actual company performance.
